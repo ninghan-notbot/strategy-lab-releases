@@ -1,0 +1,2 @@
+ea1d116f31b2d16f75b6ccb2af3cde7b1303f0e4e24dd183e93d8c4f409f98ea  StrategyLab-0.11.19-mac-arm64.zip
+eeb636b6b6c26203cd4c143a0c9134d9690ee44191e1ebb2c3715ae8ee5f2955  StrategyLab-0.11.19-windows-x64.zip

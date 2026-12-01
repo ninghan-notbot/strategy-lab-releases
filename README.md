@@ -1,22 +1,15 @@
 # Strategy Lab
 
-本地 AI 策略研究与模拟交易软件。每位试用者使用独立邀请码，首次联网激活起计 60 个 UTC 自然日。下载和解压均免密。
+本地 AI 投资策略研究及模拟交易。朋友使用个人邀请码，首次联网激活起计 60 个 UTC 自然日。下载和解压均免密。
 
-Local AI strategy research and paper trading. Each invitation grants 60 UTC calendar days from first online activation. Download the ZIP for your platform and extract the entire folder.
+## 0.11.19 · Mac 邀请预发布
 
-## 0.11.18 · 邀请预发布 / Invitation prerelease
+[Mac Apple 芯片 ZIP](https://github.com/ninghan-notbot/strategy-lab-releases/releases/download/v0.11.19/StrategyLab-0.11.19-mac-arm64.zip) · [版本与验收状态](https://github.com/ninghan-notbot/strategy-lab-releases/releases/tag/v0.11.19) · [SHA-256](SHA256SUMS-0.11.19.txt)
 
-- [Mac · Apple 芯片 / Apple silicon](https://github.com/ninghan-notbot/strategy-lab-releases/releases/download/v0.11.18/StrategyLab-0.11.18-mac-arm64.zip)
-- [Windows · x64](https://github.com/ninghan-notbot/strategy-lab-releases/releases/download/v0.11.18/StrategyLab-0.11.18-windows-x64.zip)
+[中文使用说明](Guide-0.11.19-zh.md) · [English user guide](Guide-0.11.19-en.md) · [数据接入](Data-0.11.19-zh.md) · [Data setup](Data-0.11.19-en.md)
 
-[中文使用说明](Guide-0.11.18-zh.md) · [English user guide](Guide-0.11.18-en.md)
+Mac 安装包已在 Apple 芯片 Mac 打开独立窗口，已有邀请重开续验通过。应用采用本地签名，未经 Apple 公证。首次激活的新用户钥匙串保存和中国大陆网络实测待完成。Windows x64 仅供原故障机验证，尚未对普通用户放行。
 
-[数据接入](Data-0.11.18-zh.md) · [Data setup](Data-0.11.18-en.md) · [SHA-256](SHA256SUMS-0.11.18.txt)
+The Mac invitation prerelease runs on Apple silicon. It is locally signed and is not notarized by Apple. Fresh-user activation and mainland China connectivity await field checks. Windows x64 remains under hardware validation.
 
-Mac 独立窗口、签名更新以及从钥匙串读回已有邀请已验证。此版本未获 Apple 公证。新设备首次激活、Windows 实机安装与更新、中国大陆网络下的下载和反馈仍待实测。
-
-The Mac app, signed update and renewal from an existing Keychain entry have been tested. The Mac build is not Apple-notarized. First activation on a fresh device, Windows installation and update, and mainland China connectivity await field validation.
-
-文档按适用的软件版本独立维护。使用说明与常见问题可随试用反馈更新，软件包和校验摘要保持对应。Feedback is voluntary and retained for 180 days, with early deletion available. Device activity reporting requires separate consent.
-
-[产品展示 / Product showcase](https://github.com/ninghan-notbot/strategy-lab)
+文档按软件版本独立维护。主动反馈可保留 180 天并可申请提前删除，活跃度单独征得同意。[产品展示](https://github.com/ninghan-notbot/strategy-lab)
