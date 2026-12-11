@@ -1,0 +1,12 @@
+{
+ "product": "StrategyLab",
+ "version": "0.11.21",
+ "schema_version": 8,
+ "notes": "Strategy Lab Invite 0.11.21 (abbd65a)",
+ "package": "StrategyLab-0.11.21.tar.gz",
+ "sha256": "d4382bf75e7446bfe718dc31778d275db5434f8f54562f9f60e64f53de76b1c9",
+ "size": 2343873,
+ "published_at": "2026-12-11T22:26:18Z",
+ "key_id": "781eca88c75cabbd",
+ "package_url": "https://github.com/ninghan-notbot/strategy-lab-releases/releases/download/v0.11.21/StrategyLab-0.11.21.tar.gz"
+}
