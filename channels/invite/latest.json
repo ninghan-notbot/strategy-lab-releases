@@ -1,12 +1,12 @@
 {
  "product": "StrategyLab",
- "version": "0.11.27",
+ "version": "0.11.28",
  "schema_version": 8,
- "notes": "Strategy Lab Invite 0.11.27 (257c6a8)",
- "package": "StrategyLab-0.11.27.tar.gz",
- "sha256": "1f11c38478668f18bbd70bbd0416cc3914b425b703a161dfd4713bc4097cbdda",
- "size": 2489052,
- "published_at": "2026-12-22T13:09:48Z",
+ "notes": "Strategy Lab Invite 0.11.28 (182c4d8)",
+ "package": "StrategyLab-0.11.28.tar.gz",
+ "sha256": "560edcf77dc67e028f5c916dcad92629fcc75ee983e61effe06f61313e5ccfae",
+ "size": 2493786,
+ "published_at": "2026-12-22T16:58:19Z",
  "key_id": "781eca88c75cabbd",
- "package_url": "https://github.com/ninghan-notbot/strategy-lab-releases/releases/download/v0.11.27/StrategyLab-0.11.27.tar.gz"
+ "package_url": "https://downloads.notbotlabs.com/strategy-lab/releases/0.11.28/StrategyLab-0.11.28.tar.gz"
 }
