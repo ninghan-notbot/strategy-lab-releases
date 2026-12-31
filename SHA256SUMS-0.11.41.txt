@@ -1,0 +1,2 @@
+767caebdf3c30bc0dc6692ce50f74ae94ca810b490621cd9afc7fd16c35da552  StrategyLab-0.11.41-mac-arm64.zip
+6e3eebddad793b57632bb74bd9860b0d4505686d84e78b0190662730cb2f54fa  StrategyLab-0.11.41.tar.gz
