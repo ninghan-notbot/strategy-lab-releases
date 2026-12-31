@@ -1,0 +1,1 @@
+d62a4e5ece2b92eb56f9ecf78bc5072956547422f56cb3c5c52002e83aacaccf  StrategyLab-0.11.39-mac-arm64.zip
